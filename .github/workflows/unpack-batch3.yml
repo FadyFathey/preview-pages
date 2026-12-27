@@ -1,0 +1,41 @@
+name: Unpack theme batch3
+on:
+  push:
+    paths:
+      - 'publish-theme-batch3.zip'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack batch and commit
+        run: |
+          set -e
+          unzip -l publish-theme-batch3.zip
+          rm -rf /tmp/unpack-batch3
+          mkdir -p /tmp/unpack-batch3
+          unzip -o publish-theme-batch3.zip -d /tmp/unpack-batch3
+          rm -rf /tmp/unpack-batch3/__MACOSX
+          find /tmp/unpack-batch3 -name '.DS_Store' -delete
+          SRC=/tmp/unpack-batch3
+          COUNT=$(find "$SRC" -mindepth 1 -maxdepth 1 | wc -l)
+          if [ "$COUNT" -eq 1 ]; then
+            ONLY=$(find "$SRC" -mindepth 1 -maxdepth 1 -type d)
+            if [ -n "$ONLY" ] && [ ! -f "$ONLY/index.html" ]; then
+              SUBS=$(find "$ONLY" -mindepth 2 -maxdepth 2 -name index.html | wc -l)
+              if [ "$SUBS" -ge 2 ]; then SRC="$ONLY"; fi
+            fi
+          fi
+          echo "Copying from: $SRC"
+          find "$SRC" -mindepth 1 -maxdepth 2 | sort
+          cp -a "$SRC"/. .
+          rm -f publish-theme-batch3.zip
+          rm -f .github/workflows/unpack-batch3.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Publish theme batch3 preview pages"
+          git push origin HEAD:main
