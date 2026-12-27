@@ -1,0 +1,28 @@
+name: Unpack theme batch 10
+on:
+  push:
+    paths:
+      - 'publish-theme-batch10.zip'
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack batch and remove archive and workflow
+        run: |
+          python3 - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('publish-theme-batch10.zip') as z:
+              for n in z.namelist():
+                  print(n)
+              z.extractall('.')
+          PY
+          rm publish-theme-batch10.zip
+          rm .github/workflows/unpack-batch10.yml
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -m 'Publish theme batch 10 pages'
+          git push
