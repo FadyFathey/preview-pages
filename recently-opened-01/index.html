@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10281e">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="تصفّح أطباق مطعم وَقَد في حي العارض بالرياض وجهّز طلبك عبر واتساب.">
+  <title>مطعم وَقَد | من الجمر إلى سفرتك</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#menu">انتقل إلى قائمة الطعام</a>
+  <aside class="demo-banner" aria-label="نسخة تجريبية">
+    <div class="wrap"><strong>نسخة تجريبية</strong><span>جرّب الموقع حتى معاينة الرسالة. الطلبات والحجوزات لا تُرسل.</span></div>
+  </aside>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#" class="brand" aria-label="مطعم وَقَد، الصفحة الرئيسية">
+        <span class="brand-name">وَقَد</span>
+        <span class="brand-latin" lang="en" dir="ltr">WAQED</span>
+      </a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="#menu">قائمة الطعام</a>
+        <a class="faq-nav" href="#faq">أسئلة شائعة</a>
+        <a href="#visit">الموقع والساعات</a>
+      </nav>
+      <button class="header-order outline" type="button" data-open-order>طلبك<span class="count" aria-hidden="true">٠</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/charcoal.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">من الجمر<br><span>إلى سفرتك.</span></h1>
+          <p>مشاوي على الفحم، بيتزا وفخاريات. اختر اللي تشتهيه من وَقَد وجهّز طلبك على واتساب.</p>
+          <a class="button gold" href="#menu">تصفّح المنيو <span class="arrow down" aria-hidden="true"></span></a>
+        </div>
+        <span class="hero-caption">صورة توضيحية</span>
+      </div>
+    </section>
+
+    <div class="info-strip">
+      <div class="wrap strip-inner">
+        <a href="#visit"><span class="pin" aria-hidden="true"></span> الرياض، حي العارض</a>
+        <a href="#visit"><span class="clock" aria-hidden="true"></span> من ٣ عصرًا إلى ٣ فجرًا</a>
+        <a class="strip-phone" href="tel:+966500580086"><bdi>050 058 0086</bdi></a>
+      </div>
+    </div>
+
+    <section class="story-intro" aria-labelledby="story-title">
+      <div class="wrap story-intro-inner">
+        <h2 id="story-title">سفرة تجمع الفرن والجمر</h2><p>في وَقَد تقدر تبني طلبك حول صحن كفتة مشوية، أو تبدأ ببيتزا وفطائر للمشاركة، أو تختار فخارية جبنة مع الخبز. لو الأذواق مختلفة، اجمع أكثر من قسم في طلب واحد.</p>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="menu-heading">
+          <div>
+            <h2 id="menu-title">قائمة وَقَد</h2>
+            <p>اختر أطباقك، وأكّد الأسعار والتوفّر مع المطعم على واتساب.</p>
+          </div>
+          <nav class="filters" aria-label="أقسام قائمة الطعام">
+            <button type="button" data-filter="all" aria-pressed="true">الكل</button>
+            <button type="button" data-filter="grill" aria-pressed="false">مشاوي</button>
+            <button type="button" data-filter="oven" aria-pressed="false">بيتزا وفطائر</button>
+            <button type="button" data-filter="clay" aria-pressed="false">فخاريات</button>
+            <button type="button" data-filter="burger" aria-pressed="false">برجر</button>
+          </nav>
+        </div>
+
+        <div class="menu-grid" id="dishes">
+          <article class="dish" data-id="kofta" data-category="grill">
+            <img src="assets/kofta.webp" width="930" height="400" alt="كفتة مشوية مع بطاطس وخضار" loading="lazy">
+            <div class="dish-copy"><h3>كفتة وَقَد المشوية</h3><p>كفتة لحم مع بطاطس وخضار مشوية وخبز.</p><button class="add" type="button" data-add="kofta" aria-label="أضف كفتة وَقَد المشوية">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish" data-id="pizza" data-category="oven">
+            <img src="assets/pizza.webp" width="930" height="560" alt="بيتزا وَقَد سبيشال بحواف ذهبية" loading="lazy">
+            <div class="dish-copy"><h3>بيتزا وَقَد سبيشال</h3><p>بيتزا بحواف ذهبية مع الفلفل والصوص.</p><button class="add" type="button" data-add="pizza" aria-label="أضف بيتزا وَقَد سبيشال">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish" data-id="fakharia" data-category="clay">
+            <img src="assets/fakharia.webp" width="448" height="365" alt="كرات البطاطس بالجبنة في طبق فخاري" loading="lazy">
+            <div class="dish-copy"><h3>فخارية بطاطس بالجبنة</h3><p>كرات بطاطس تحت طبقة جبنة سايحة.</p><button class="add" type="button" data-add="fakharia" aria-label="أضف فخارية بطاطس بالجبنة">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish" data-id="flatbread" data-category="oven">
+            <img src="assets/flatbread.webp" width="446" height="288" alt="فطيرة عش بلبل بالجبنة" loading="lazy">
+            <div class="dish-copy"><h3>عش بلبل</h3><p>فطيرة بالجبنة مخبوزة بحواف ذهبية.</p><button class="add" type="button" data-add="flatbread" aria-label="أضف عش بلبل">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish" data-id="fatayer" data-category="oven">
+            <img src="assets/fatayer.webp" width="384" height="326" alt="علبة فطائر ذهبية متنوعة" loading="lazy">
+            <div class="dish-copy"><h3>بوكس فطائر</h3><p>فطائر ذهبية بحشوات متنوعة.</p><button class="add" type="button" data-add="fatayer" aria-label="أضف بوكس فطائر">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish" data-id="burger" data-category="burger">
+            <img src="assets/burger.webp" width="358" height="320" alt="ساندويتش برجر وَقَد" loading="lazy">
+            <div class="dish-copy"><h3>برجر وَقَد</h3><p>حدّد اللحم أو الدجاج أو الكرسبي في ملاحظاتك.</p><button class="add" type="button" data-add="burger" aria-label="أضف برجر وَقَد">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish text-dish" data-id="sausage-pizza" data-category="oven">
+            <div class="dish-copy"><h3>بيتزا نقانق</h3><p>خيار من قسم البيتزا. اسأل المطعم عن الأحجام المتوفّرة.</p><button class="add" type="button" data-add="sausage-pizza" aria-label="أضف بيتزا نقانق">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+          <article class="dish text-dish" data-id="kofta-bread" data-category="grill">
+            <div class="dish-copy"><h3>كفتة مشوية داخل الخبز</h3><p>كفتة مشوية مع الخضار داخل الخبز.</p><button class="add" type="button" data-add="kofta-bread" aria-label="أضف كفتة مشوية داخل الخبز">أضف للطلب <span aria-hidden="true">+</span></button></div>
+          </article>
+        </div>
+        <noscript><p>فعّل JavaScript لتجربة الطلب ومعاينة الرسالة.</p></noscript>
+      </div>
+    </section>
+
+    <section class="story-guide" aria-labelledby="guide-title" id="guide">
+      <div class="wrap">
+        <h2 id="guide-title">وش تشتهي اليوم؟</h2>
+        <div class="story-grid"><article><h3>على الجمر</h3><p>إذا ودّك بطبق رئيسي، ابدأ بكفتة وَقَد. تجي مع بطاطس وخضار مشوية وخبز. ولو تفضّلها بساندويتش، اختَر الكفتة المشوية داخل الخبز.</p></article><article><h3>من الفرن</h3><p>جرّب بيتزا وَقَد سبيشال لو تبغى تشاركها، أو اختَر عش بلبل وبوكس الفطائر لسفرة فيها أكثر من لقمة. اسأل عن الحشوات المتوفرة يوم الطلب.</p></article><article><h3>جبنة سايحة في الفخار</h3><p>كرات البطاطس بالجبنة خيار من قسم الفخاريات. ضمّها لطلب المشاوي، أو خذ معها من الفطائر إذا ودّك بطلب من الفرن والفخار.</p></article></div>
+        <a class="button gold" href="#menu">ارجع إلى قائمة الطعام <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+    <section class="story-faq wrap" aria-labelledby="faq-title" id="faq">
+      <h2 id="faq-title">أسئلة شائعة</h2>
+      <div><details><summary>كيف أطلب أكثر من صنف؟</summary><p>أضف الأصناف من المنيو، وافتح «طلبك» لمراجعة الكميات. تقدر تزيد أو تشيل أي صنف قبل فتح الرسالة في واتساب.</p></details><details><summary>كيف أحدد نوع البرجر؟</summary><p>اختَر برجر وَقَد واكتب نوعه في الملاحظات: لحم أو دجاج أو كرسبي. إذا طلبت أنواعًا مختلفة، اكتب كمية كل نوع.</p></details><details><summary>هل أقدر أعرف السعر قبل ما أؤكد الطلب؟</summary><p>الرسالة تضم الأصناف والكميات وتسأل المطعم عن السعر والتوفّر. اسأل أيضًا عن الاستلام أو التوصيل حسب موقعك.</p></details><details><summary>وين المطعم ومتى يفتح؟</summary><p>مطعم وَقَد في الرياض، حي العارض، والمواعيد المعلنة من الساعة ٣ عصرًا إلى ٣ فجرًا. تقدر تفتح الخريطة من قسم الموقع.</p></details></div>
+    </section>
+
+    <section class="visit" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-inner">
+        <div>
+          <h2 id="visit-title">حيّاكم في وَقَد.</h2>
+          <p>حي العارض، الرياض<br>من ٣ عصرًا إلى ٣ فجرًا</p>
+        </div>
+        <div class="visit-actions">
+          <a class="button gold" href="https://maps.app.goo.gl/hEk4JHkvLaEzR6Ss5?g_st=ic" target="_blank" rel="noopener noreferrer">افتح الموقع على الخريطة <span class="arrow diagonal" aria-hidden="true"></span></a>
+          <a class="button outline" href="tel:+966500580086">اتصل بالمطعم <bdi>050 058 0086</bdi></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">وَقَد <span>للمذاق حكاية</span></span>
+      <a href="https://www.instagram.com/rest.waqed/" target="_blank" rel="noopener noreferrer">إنستغرام <span class="arrow diagonal" aria-hidden="true"></span></a>
+      <span class="preview-label">نسخة تجريبية</span>
+    </div>
+  </footer>
+
+  <button class="quick-order" type="button" data-open-order hidden>راجع طلبك <span class="count" aria-hidden="true">٠</span></button>
+  <span class="sr-only" id="status" role="status"></span>
+
+  <dialog class="order-dialog" id="order" aria-labelledby="order-title">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h2 id="order-title">طلبك من وَقَد</h2>
+        <form method="dialog"><button class="close" aria-label="إغلاق الطلب" autofocus><span aria-hidden="true">×</span></button></form>
+      </div>
+      <div class="drawer-body">
+        <p id="order-empty">أضف طبقًا من المنيو عشان تجهّز طلبك.</p>
+        <button class="button outline" id="browse-from-order" type="button">تصفّح المنيو</button>
+        <ul class="order-lines" id="order-lines" aria-label="الأصناف المختارة"></ul>
+        <div class="notes" id="order-notes" hidden>
+          <label for="notes">ملاحظات الطلب <span>(اختياري)</span></label>
+          <textarea id="notes" rows="3" maxlength="240" placeholder="مثلًا: برجر دجاج، بدون بصل"></textarea>
+        </div>
+        <div class="message-preview" hidden>
+          <label>رسالة واتساب التجريبية<textarea rows="7" readonly></textarea></label>
+          <p class="preview-note">هذه معاينة فقط. لم تُرسل الرسالة.</p>
+          <button type="button" class="copy">انسخ نص الرسالة</button>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </div>
+      <div class="drawer-footer" id="order-footer" hidden>
+        <p>راجع طلبك وشاهد كيف سيظهر في رسالة واتساب.</p>
+        <button class="button gold" id="preview-order" type="button">عاين رسالة واتساب <span class="arrow diagonal" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

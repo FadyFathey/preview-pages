@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1d1832">
+  <meta name="description" content="نادي رياضي نسائي في الهفوف. حدّدي اهتمامك واسألي عن جدول الحصص أو خيارات الاشتراك.">
+  <title>نجوم الرشاقة | كل حركة بداية.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="pulse gym" style="--ink:#1d1832;--paper:#f5eff9;--accent:#f9a4d7;--stage:#24203a;--on-stage:#f6e9fa">
+  <a class="skip" href="#catalog">تخطَّ إلى القائمة</a>
+  <aside class="demo-banner" aria-label="نسخة تجريبية">
+    <div class="wrap"><strong>نسخة تجريبية</strong><span>جرّب الموقع حتى معاينة الرسالة. الطلبات والحجوزات لا تُرسل.</span></div>
+  </aside>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#"><strong>نجوم الرشاقة</strong><small dir="auto">FITNESS STARS</small></a>
+      <nav aria-label="التنقل الرئيسي"><a href="#catalog">خيارات النادي</a><a href="#faq">أسئلة شائعة</a><a href="#contact">التواصل</a></nav>
+      <a href="#request" class="header-cta">استفسري عن النادي<span aria-hidden="true">↖</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-body">
+        <div class="hero-copy"><h1 id="hero-title">كل حركة بداية.</h1><p>نادي رياضي نسائي في الهفوف. حدّدي اهتمامك واسألي عن جدول الحصص أو خيارات الاشتراك.</p>
+          <a href="#catalog" class="action">خيارات النادي<span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-photo"><img src="assets/hero.webp" alt="" width="1440" height="810" fetchpriority="high"><figcaption>صورة توضيحية</figcaption></figure>
+      </div>
+    </section>
+    <section class="story-intro" aria-labelledby="story-title">
+      <div class="wrap story-intro-inner">
+        <h2 id="story-title">خطوة أولى تناسب جدولك</h2><p>سواء تبغين معلومات عن الحصص أو تبغين تزورين النادي قبل الاشتراك، حدّدي اللي يهمك. أضيفي الوقت الأنسب لكِ عشان النادي يرد بالمعلومات اللي تحتاجينها.</p>
+      </div>
+    </section>
+    <section class="wrap catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-main">
+        <h2 id="catalog-title">اختاري كيف تبدئين</h2>
+        <div class="items"><article class="item">
+            <div class="item-copy"><h3>جدول الحصص الجماعية</h3><p>اطلبي أحدث جدول من النادي.</p>
+            <button type="button" class="pick" data-pick="0" aria-label="اختَر جدول الحصص الجماعية" aria-pressed="false">اختَر <span aria-hidden="true">+</span></button></div>
+            </article><article class="item">
+            <div class="item-copy"><h3>الاشتراكات</h3><p>اسألي عن خيارات الاشتراك والأسعار.</p>
+            <button type="button" class="pick" data-pick="1" aria-label="اختَر الاشتراكات" aria-pressed="false">اختَر <span aria-hidden="true">+</span></button></div>
+            </article><article class="item">
+            <div class="item-copy"><h3>زيارة النادي</h3><p>استفسري عن الوقت المناسب للزيارة.</p>
+            <button type="button" class="pick" data-pick="2" aria-label="اختَر زيارة النادي" aria-pressed="false">اختَر <span aria-hidden="true">+</span></button></div>
+            </article></div>
+      </div>
+      <aside class="request" id="request" aria-labelledby="request-title">
+      <h2 id="request-title">استفسار للنادي</h2>
+      <form data-kind="gym" data-name="نجوم الرشاقة">
+        <p class="empty">اختر من القائمة للبدء.</p>
+        <ul class="selection" aria-label="اختياراتك"></ul>
+        <div class="fields"><label>الوقت الأنسب لكِ<select name="period" data-label="الوقت الأنسب لكِ"><option value="">اختَر</option><option>صباحًا</option><option>مساءً</option><option>مرن</option></select></label><label>ملاحظات <span>اختياري</span><textarea name="notes" data-label="ملاحظات" rows="2" maxlength="240"></textarea></label></div>
+        <p class="helper">راجع اختياراتك وشاهد نص الرسالة قبل الإرسال في النسخة الفعلية.</p>
+        <button type="submit" class="action send" disabled>عاين رسالة واتساب<span aria-hidden="true">↗</span></button>
+        <div class="message-preview" hidden>
+          <label>رسالة واتساب التجريبية<textarea rows="7" readonly></textarea></label>
+          <p class="preview-note">هذه معاينة فقط. لم تُرسل الرسالة.</p>
+          <button type="button" class="copy">انسخ نص الرسالة</button>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </form>
+      <noscript><p>فعّل JavaScript لتجربة النموذج ومعاينة الرسالة.</p></noscript>
+    </aside>
+    </section>
+    <section class="story-guide" aria-labelledby="guide-title" id="guide">
+      <div class="wrap">
+        <h2 id="guide-title">من أول استفسار لأول زيارة</h2>
+        <div class="story-grid"><article><h3>اطلبي جدول الحصص</h3><p>اكتبي الأيام أو الفترات اللي يناسبك فيها التمرين. لو توّك تبدأين، اسألي عن الحصص الأنسب لمستواك وكيف يكون حضورها.</p></article><article><h3>قارني خيارات الاشتراك</h3><p>اسألي عن المدد المتاحة والتكلفة، وعن وش يشمله كل اشتراك. اذكري لو اهتمامك الأساسي بالحصص الجماعية عشان يوضّحون لك الخيارات.</p></article><article><h3>تعرّفي على النادي</h3><p>إذا تحبّين تشوفين المكان قبل الاشتراك، اختاري «زيارة النادي». حدّدي الوقت الأنسب لكِ واسألي عن ساعات الاستقبال.</p></article></div>
+        <a class="action" href="#catalog">ارجع إلى خيارات النادي <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+    <section class="story-faq wrap" aria-labelledby="faq-title" id="faq">
+      <h2 id="faq-title">أسئلة شائعة</h2>
+      <div><details><summary>أنا مبتدئة، كيف أعرف الحصة المناسبة؟</summary><p>اذكري إنك مبتدئة واسألي النادي عن الحصص المناسبة وكيفية الاستعداد لها.</p></details><details><summary>هل الجدول يتغيّر؟</summary><p>اطلبي الجدول الحالي مباشرة من النادي. اذكري إذا أنتِ مهتمة بيوم أو وقت محدد.</p></details><details><summary>وين النادي وهل أقدر أزوره أول؟</summary><p>النادي في حي الفيصلية بالهفوف، وفيه رابط الخريطة في قسم التواصل. اسألي عن وقت الزيارة قبل التوجّه.</p></details></div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-body">
+        <div><h2>نجوم الرشاقة</h2><p>الأحساء، الهفوف، حي الفيصلية</p></div>
+        <div class="contact-links"><a href="tel:+966568468681">اتصل <bdi>0568468681</bdi></a><a href="https://maps.app.goo.gl/ZthT2vT1DCwkAJVF7?g_st=ic" target="_blank" rel="noopener noreferrer">افتح الخريطة <span aria-hidden="true">↗</span></a><a href="https://www.instagram.com/star_gym2023/" target="_blank" rel="noopener noreferrer">إنستغرام <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>نجوم الرشاقة</span><span>نسخة تجريبية</span></div></footer>
+  <a class="quick" href="#request" hidden>استفسري عن النادي <span class="quick-count"></span></a>
+  <p class="sr-only" role="status"></p>
+</body>
+</html>

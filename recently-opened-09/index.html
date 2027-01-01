@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#302b40">
+  <meta name="description" content="اختَر المناسبة، والألوان، والكلمة التي تحب أن تصل مع الورد. نبدأ من فكرتك.">
+  <title>ورد كل الفصول | لكل فصل جماله.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body class="garden flowers" style="--ink:#302b40;--paper:#f7f3e8;--accent:#cfbcdf;--stage:#e8deef;--on-stage:#3c2d4d">
+  <a class="skip" href="#catalog">تخطَّ إلى القائمة</a>
+  <aside class="demo-banner" aria-label="نسخة تجريبية">
+    <div class="wrap"><strong>نسخة تجريبية</strong><span>جرّب الموقع حتى معاينة الرسالة. الطلبات والحجوزات لا تُرسل.</span></div>
+  </aside>
+  <header class="header">
+    <div class="wrap bar">
+      <a class="brand" href="#"><strong>ورد كل الفصول</strong><small dir="auto">ALL SEASONS FLOWERS</small></a>
+      <nav aria-label="التنقل الرئيسي"><a href="#catalog">التنسيقات</a><a href="#faq">أسئلة شائعة</a><a href="#contact">التواصل</a></nav>
+      <a href="#request" class="header-cta">نسّق هديتك<span aria-hidden="true">↖</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-body">
+        <div class="hero-copy"><h1 id="hero-title">لكل فصل جماله.</h1><p>اختَر المناسبة، والألوان، والكلمة التي تحب أن تصل مع الورد. نبدأ من فكرتك.</p>
+          <a href="#catalog" class="action">التنسيقات<span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-photo"><img src="assets/hero.webp" alt="" width="928" height="1160" fetchpriority="high"><figcaption>صورة توضيحية</figcaption></figure>
+      </div>
+    </section>
+    <section class="story-intro" aria-labelledby="story-title">
+      <div class="wrap story-intro-inner">
+        <h2 id="story-title">اختَر الترتيب المناسب للحظة</h2><p>من باقة شكر إلى تنسيق لمناسبة أكبر، حدّد لمن الورد، ومتى تحتاجه، وش الألوان اللي تبيها. يقدر المحل يرد عليك بالتنسيقات والزهور المتوفرة في وقت طلبك.</p>
+      </div>
+    </section>
+    <section class="wrap catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-main">
+        <h2 id="catalog-title">نسّق هديتك</h2>
+        <div class="items"><article class="item">
+            <div class="item-copy"><h3>تنسيق ورد</h3><p>بوكيه حسب المناسبة والألوان التي تفضّلها.</p>
+            <button type="button" class="pick" data-pick="0" aria-label="اختَر تنسيق ورد" aria-pressed="false">اختَر <span aria-hidden="true">+</span></button></div>
+            </article><article class="item">
+            <div class="item-copy"><h3>ورد مع هدية</h3><p>اكتب ما تحب إضافته للتنسيق.</p>
+            <button type="button" class="pick" data-pick="1" aria-label="اختَر ورد مع هدية" aria-pressed="false">اختَر <span aria-hidden="true">+</span></button></div>
+            </article><article class="item">
+            <div class="item-copy"><h3>تنسيق للمناسبات</h3><p>شارك التاريخ والعدد والتفاصيل مع المحل.</p>
+            <button type="button" class="pick" data-pick="2" aria-label="اختَر تنسيق للمناسبات" aria-pressed="false">اختَر <span aria-hidden="true">+</span></button></div>
+            </article></div>
+      </div>
+      <aside class="request" id="request" aria-labelledby="request-title">
+      <h2 id="request-title">تفاصيل التنسيق</h2>
+      <form data-kind="flowers" data-name="ورد كل الفصول">
+        <p class="empty">اختر من القائمة للبدء.</p>
+        <ul class="selection" aria-label="اختياراتك"></ul>
+        <div class="fields"><label>المناسبة<select name="occasion" data-label="المناسبة"><option value="">اختَر</option><option>عيد ميلاد</option><option>تهنئة</option><option>شكر</option><option>مناسبة أخرى</option></select></label><label>نوع الورد المفضّل<select name="flower" data-label="نوع الورد المفضّل"><option value="">اختَر</option><option>ورد جوري</option><option>توليب</option><option>مزيج موسمي</option><option>اقتراح من المحل</option></select></label><label>الألوان<select name="colors" data-label="الألوان"><option value="">اختَر</option><option>وردي</option><option>أبيض</option><option>بنفسجي</option><option>ألوان متنوّعة</option></select></label><label>نص بطاقة الإهداء<input name="gift" data-label="نص بطاقة الإهداء" type="text" maxlength="110" placeholder="اكتب الكلمة التي تودّ إهداءها"></label><label>ملاحظات <span>اختياري</span><textarea name="notes" data-label="ملاحظات" rows="2" maxlength="240"></textarea></label></div>
+        <p class="helper">راجع اختياراتك وشاهد نص الرسالة قبل الإرسال في النسخة الفعلية.</p>
+        <button type="submit" class="action send" disabled>عاين رسالة واتساب<span aria-hidden="true">↗</span></button>
+        <div class="message-preview" hidden>
+          <label>رسالة واتساب التجريبية<textarea rows="7" readonly></textarea></label>
+          <p class="preview-note">هذه معاينة فقط. لم تُرسل الرسالة.</p>
+          <button type="button" class="copy">انسخ نص الرسالة</button>
+          <p class="copy-status" role="status"></p>
+        </div>
+      </form>
+      <noscript><p>فعّل JavaScript لتجربة النموذج ومعاينة الرسالة.</p></noscript>
+    </aside>
+    </section>
+    <section class="story-guide" aria-labelledby="guide-title" id="guide">
+      <div class="wrap">
+        <h2 id="guide-title">من الفكرة إلى الهدية</h2>
+        <div class="story-grid"><article><h3>تهنئة في وقتها</h3><p>ابدأ بالمناسبة، مثل عيد ميلاد أو تهنئة. اذكر تاريخ المناسبة وميزانيتك إذا عندك حد معين، عشان يسهل اقتراح حجم التنسيق.</p></article><article><h3>لون وورد على ذوقك</h3><p>اختَر لونًا واحدًا لو تفضّل هدية هادئة، أو اطلب تنسيقًا بألوان متنوّعة. اذكر نوع الورد اللي تحبّه كاقتراح وافتح باب البدائل حسب التوفّر.</p></article><article><h3>رسالة من عندك</h3><p>اكتب كلمات البطاقة بالصيغة اللي تبغاها، مع اسم المُرسل إذا تحب تضيفه. وإذا الورد مع هدية، وضّح نوع الهدية وعدد القطع المطلوبة.</p></article></div>
+        <a class="action" href="#catalog">ارجع إلى التنسيقات <span aria-hidden="true">↑</span></a>
+      </div>
+    </section>
+    <section class="story-faq wrap" aria-labelledby="faq-title" id="faq">
+      <h2 id="faq-title">أسئلة شائعة</h2>
+      <div><details><summary>وش الفرق بين تنسيق ورد وتنسيق مناسبة؟</summary><p>اختَر تنسيق ورد إذا تبغى باقة أو هدية لشخص. لو عندك تاريخ واحتياج لأكثر من قطعة، اختَر تنسيق مناسبة واذكر العدد والتفاصيل.</p></details><details><summary>هل ممكن أختار الألوان من غير ما أحدد نوع الورد؟</summary><p>إيه، حدّد الألوان واختَر «اقتراح من المحل» في نوع الورد. كذا المحل يقدر يقترح حسب الموسم والمتوفّر.</p></details><details><summary>وين المحل؟</summary><p>في الأحساء، القصانية ١، مقابل مستشفى ابن جلوي. تقدر تتواصل مع المحل على الرقم المعلن للاستفسار عن التجهيز أو الاستلام.</p></details></div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-body">
+        <div><h2>ورد كل الفصول</h2><p>الأحساء، القصانية ١، مقابل مستشفى ابن جلوي</p></div>
+        <div class="contact-links"><a href="tel:+966551341246">اتصل <bdi>0551341246</bdi></a><a href="https://www.instagram.com/allseason.flowers/" target="_blank" rel="noopener noreferrer">إنستغرام <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>ورد كل الفصول</span><span>نسخة تجريبية</span></div></footer>
+  <a class="quick" href="#request" hidden>نسّق هديتك <span class="quick-count"></span></a>
+  <p class="sr-only" role="status"></p>
+</body>
+</html>
